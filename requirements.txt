@@ -1,0 +1,8 @@
+
+
+flask
+fastapi
+uvicorn
+transformers
+torch
+sentencepiece
